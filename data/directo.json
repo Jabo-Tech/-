@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-12-19T12:46:40.146Z",
-  "temperatura": 8.277777777777779,
-  "sensacion": 4.388888888888888,
+  "actualizado": "2026-12-19T17:22:38.183Z",
+  "temperatura": 4.000000000000002,
+  "sensacion": -0.2777777777777778,
   "humedad": 88,
-  "viento": 29.129054000000004,
-  "racha": 38.463226,
-  "direccionGrados": 274,
+  "viento": 20.599552000000003,
+  "racha": 23.818232000000002,
+  "direccionGrados": 277,
   "direccion": "O",
   "direccionNombre": "Oeste",
-  "presion": 997.291855,
-  "lluviaHoy": 0,
+  "presion": 998.307772,
+  "lluviaHoy": 1.778,
   "intensidadLluvia": 0,
-  "radiacion": 111.8,
-  "uvi": 1
+  "radiacion": 0,
+  "uvi": 0
 }
